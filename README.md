@@ -1,16 +1,64 @@
-# Ankit Prakash — Personal Portfolio
+# Ankit Prakash | Personal Portfolio
 
-**Live address:** Add the actual GitHub Pages URL after deployment.
+A responsive personal portfolio website developed using HTML5 and CSS3 as part of Workora's Web Development Internship – Task 1.
 
-Workora Web Development Task 1. A responsive personal profile built with semantic HTML and external CSS.
+## Live Website
 
-## Run locally
-Open index.html or run `node serve.mjs` with Node.js 20+. Run `node check.mjs` for the supplied checks.
+https://ankitprakash784-debug.github.io/personal-portfolio/
+
+## About the Project
+
+This website showcases my educational background, technical skills, projects, achievements, and contact information.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- CSS Flexbox
+- CSS Grid
+- Git and GitHub
+- GitHub Pages
 
 ## Features
-Semantic landmarks, accessible navigation, Flexbox skills, responsive Grid projects, and keyboard focus styles.
 
-## Before submission
-Add a browser screenshot as screenshot.png and link it here. Test at 360px and with Tab, record your actual results, and add two or three sentences in your own words about what you learned. Publish on GitHub Pages and verify both links in incognito mode.
+- Responsive mobile-friendly design
+- Semantic HTML structure
+- Professional dark theme
+- Accessible navigation
+- Project showcase
+- Social media and contact links
+- Keyboard focus styles
 
-Project images are title graphics, not screenshots. Replace with real screenshots if available.
+## Featured Projects
+
+- MediVault X
+- CivicPulse AI
+- ORBIT-SHIELD AI
+
+## Screenshot
+
+![Portfolio Preview](screenshot.png)
+
+## Run Locally
+
+Download or clone the repository and open index.html in a web browser.
+
+## Learning Outcomes
+
+This project demonstrates semantic HTML, external CSS, responsive layouts, image paths, and website deployment using GitHub Pages.
+
+## Testing
+
+- Desktop layout checked
+- Mobile layout checked at 440px
+- Profile image loading verified
+- GitHub Pages deployment successful
+
+## Author
+
+Ankit Prakash
+B.Tech Computer Science and Engineering
+
+GitHub: https://github.com/ankitprakash784-debug
+
+LinkedIn: https://linkedin.com/in/ankit-prakash-b9451a392
